@@ -1,11 +1,19 @@
-# claude-config
+<p align="center"><a href="assets/presentation/banner.png"><img src="assets/presentation/banner.png" width="900" alt="Project Context: On-demand workflow · Personal configuration reference"></a></p>
 
-Personal Claude Code configuration: cross-project working preferences and the
-`project-context` skill (project onboarding / context refresh / lesson harvesting).
+# Project Context
 
-**The skill is deliberately NOT installed into `~/.claude/skills/`.** It lives
-only in this repo and is used on demand by pointing Claude at it. Do not
-"helpfully" install it globally.
+A small configuration reference and an on-demand project-context skill for
+Claude Code. The skill has three modes: get oriented in a repository, refresh
+stale context, and decide which lessons are worth retaining.
+
+Read [the skill](skills/project-context/SKILL.md) for the procedure. The root
+[CLAUDE.md](CLAUDE.md) contains personal working preferences, not universal
+requirements for every project. Review it before borrowing any rules.
+
+The skill is deliberately used on demand. Nothing in this repository needs
+to be copied into a global configuration directory merely to read or try it.
+
+[![Three modes for keeping repository context useful](assets/presentation/overview.png)](assets/presentation/overview.png)
 
 ## Contents
 
@@ -46,3 +54,9 @@ Copy-Item skills\project-context\SKILL.md "$HOME\.claude\skills\project-context\
 - Lessons are promoted upward (project → global) only with repeated or explicit
   evidence; a single occurrence is a note, not a rule.
 - No project facts or secrets ever land in the global layers.
+
+## Illustration sources
+
+The figures explain the repository’s scope; they are not captured product
+screens or benchmark results. Editable sources and rendering instructions are
+in [scripts/artwork](scripts/artwork/README.md).

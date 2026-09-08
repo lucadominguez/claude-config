@@ -1,0 +1,45 @@
+{
+  "title": "Project Context",
+  "eyebrow": "Source and status",
+  "subtitle": [
+    "Orient on a repository.",
+    "Refresh context. Keep useful lessons."
+  ],
+  "status": "On-demand workflow \u00b7 Personal configuration reference",
+  "motif": "book",
+  "accent": "#665879",
+  "footer": "claude-config",
+  "overview_title": "Three modes for keeping repository context useful",
+  "overview_subtitle": "Repository overview. Read the source and limitations alongside the illustration.",
+  "nodes": [
+    {
+      "icon": "scope",
+      "title": "Bootstrap",
+      "lines": [
+        "Read the repository.",
+        "Write a grounded briefing."
+      ]
+    },
+    {
+      "icon": "cycle",
+      "title": "Refresh",
+      "lines": [
+        "Recheck paths and commands.",
+        "Replace stale assumptions."
+      ]
+    },
+    {
+      "icon": "book",
+      "title": "Harvest",
+      "lines": [
+        "Separate local and general lessons.",
+        "Keep private facts private."
+      ]
+    }
+  ],
+  "notes": [
+    "Source-grounded overview",
+    "No runtime or outcome guarantee"
+  ],
+  "caveat": "Conceptual illustration of repository scope, not a screenshot or measured result."
+}
